@@ -3,16 +3,8 @@ Full-Stack Software Engineer | FinTech · SaaS · EdTech
 
 I build and improve production web and mobile applications for startups and international teams. My work covers everything from user-facing features and backend APIs to database design, system integration and deployment.
 
-Portfolio · LinkedIn · Email
-Selected engineering work
-FinTech SuperApp Ecosystem · Ethiopia
-Contributed to a multi-platform digital financial services ecosystem connecting customers, merchants, agents, distributors and back-office teams.
-- Integrated payment, QR collection, refund and digital identity workflows across web and mobile applications.
-- Implemented customer-facing fraud controls, OTP verification and pending transaction states.
-- Worked with international teams to integrate APIs and handle transaction edge cases reliably.
-Client systems and source code are confidential. A project walkthrough may be available subject to approval.
-Innovative Research Xpress (IRX) · Thailand
-Helped modernize a legacy academic publishing platform using Next.js, NestJS and PostgreSQL. Implemented and tested role-based manuscript submission, peer review, editorial decisions and revision workflows, and worked on Docker-based VPS deployment.
+[Portfolio](https://www.hashir.site/) · LinkedIn · Email
+
 
 View platform
 ASWAD · Thailand
