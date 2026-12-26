@@ -3,7 +3,7 @@ Full-Stack Software Engineer | FinTech · SaaS · EdTech
 
 I build and improve production web and mobile applications for startups and international teams. My work covers everything from user-facing features and backend APIs to database design, system integration and deployment.
 
-[Portfolio](https://www.hashir.site/) · LinkedIn · Email
+[Portfolio](https://www.hashir.site/) · [LinkedIn](https://www.linkedin.com/in/hashir-amanullah-bb15b232b/) · hashiramanullah013@gmail.com
 
 
 View platform
