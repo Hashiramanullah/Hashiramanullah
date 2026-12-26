@@ -26,4 +26,4 @@ I care about clear API contracts, reliable transaction states, maintainable code
 Work with me
 Open to remote full-stack engineering roles and long-term client partnerships. I help teams build new products, improve existing systems and deliver features from requirements to deployment.
 
-Explore my portfolio · Connect on LinkedIn · Get in touch
+Explore my portfolio · Connect on [LinkedIn](https://www.linkedin.com/in/hashir-amanullah-bb15b232b/) · Get in touch
